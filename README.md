@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey, I'm Soumith.
 
-<!--
-**soumithkondamadugula/soumithkondamadugula** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Student Founder · Applied AI · Decision Intelligence**
 
-Here are some ideas to get you started:
+I'm interested in building intelligent systems that turn complex information into better decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My work explores the intersection of artificial intelligence, applied mathematics, and entrepreneurship — from predictive modeling and optimization to autonomous systems.
+
+## What I'm Exploring
+
+- **Predictive Intelligence:** Machine learning and statistical modeling.
+- **Decision Systems:** Ranking, optimization, and reasoning under uncertainty.
+- **Agentic AI:** Intelligent workflows that connect reasoning with execution.
+- **Applied AI:** Translating technical ideas into real-world solutions.
+
+## What I'm Building
+
+- **Morsel** — Low-cost assistive robotics.
+- **[Tell](https://github.com/soumithkondamadugula/tell)** — Predictive intelligence for volleyball analytics.
+- **[InnovateATL](https://innovateatl.org)** — Expanding access to student entrepreneurship.
+
+## Currently Learning
+
+Python · Machine Learning · Applied Mathematics · AI Engineering
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/soumith-kondamadugula/)
