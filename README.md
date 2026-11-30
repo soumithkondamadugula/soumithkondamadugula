@@ -22,7 +22,7 @@ My work explores the intersection of artificial intelligence, applied mathematic
 
 ## Open-Source Projects
 
-- **[RankLab](https://github.com/soumithkondamadugula/ranklab)** — Experimental Python toolkit for evaluating decision ranking robustness under uncertain preferences and criterion values.
+- **[RankLab](https://github.com/soumithkondamadugula/ranklab)** — An open-source Python toolkit for evaluating ranking robustness under uncertainty using Monte Carlo simulations and multi-criteria decision analysis. [Interactive Demo](https://ranklab-demo.vercel.app/)
 
 ## Currently Learning
 
