@@ -15,10 +15,10 @@ My work explores the intersection of artificial intelligence, applied mathematic
 
 ## What I'm Building
 
+- **[InnovateATL](https://innovateatl.org)** — Expanding access to student entrepreneurship.
+- **[VCTRYPrep](https://www.vctryprep.com/)** — Building educational tools and competition preparation resources for students.
 - **Morsel** — Low-cost assistive robotics.
 - **[Tell](https://github.com/soumithkondamadugula/tell)** — Predictive intelligence for volleyball analytics.
-- **[InnovateATL](https://innovateatl.org)** — Expanding access to student entrepreneurship.
-- **VCTRYPrep** — Building educational tools and competition preparation resources for students.
 
 ## Currently Learning
 
