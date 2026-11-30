@@ -18,6 +18,7 @@ My work explores the intersection of artificial intelligence, applied mathematic
 - **Morsel** — Low-cost assistive robotics.
 - **[Tell](https://github.com/soumithkondamadugula/tell)** — Predictive intelligence for volleyball analytics.
 - **[InnovateATL](https://innovateatl.org)** — Expanding access to student entrepreneurship.
+- **VCTRYPrep** — Building educational tools and competition preparation resources for students.
 
 ## Currently Learning
 
