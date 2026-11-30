@@ -20,6 +20,10 @@ My work explores the intersection of artificial intelligence, applied mathematic
 - **Morsel** — Low-cost assistive robotics.
 - **[Tell](https://github.com/soumithkondamadugula/tell)** — Predictive intelligence for volleyball analytics.
 
+## Open-Source Projects
+
+- **[RankLab](https://github.com/soumithkondamadugula/ranklab)** — Experimental Python toolkit for evaluating decision ranking robustness under uncertain preferences and criterion values.
+
 ## Currently Learning
 
 Python · Machine Learning · Applied Mathematics · AI Engineering
