@@ -27,6 +27,12 @@ My work explores the intersection of artificial intelligence, applied mathematic
   - Mathematical validation against three established decision-analysis libraries.
   - [Live Demo](https://ranklab-demo.vercel.app/) · [Technical Validation](https://github.com/soumithkondamadugula/ranklab/tree/main/validation)
 
+- **[SponsorGraph](https://github.com/soumithkondamadugula/sponsorgraph)** — An open-source research optimization system for evidence-grounded sponsorship prioritization under uncertainty.
+  - Integrates [RankLab](https://github.com/soumithkondamadugula/ranklab) as its decision-analysis engine, with exact interval rank bounds and budget-constrained research planning.
+  - 120 automated Python tests and 18 passing browser test executions across Chromium, Firefox, and WebKit.
+  - Pilot dataset of 25 Atlanta-area prospects, 176 reviewed evidence claims, and 60 public source documents.
+  - [Live Demo](https://sponsorgraph-workspace.vercel.app/) · [Technical Evaluation](https://github.com/soumithkondamadugula/sponsorgraph/blob/main/docs/phase3-evaluation.md)
+
 ## Currently Learning
 
 Python · Machine Learning · Applied Mathematics · AI Engineering
